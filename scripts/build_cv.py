@@ -409,7 +409,7 @@ def build_html(data):
   <section>
     <h2>Research Interests</h2>
     <ul class="research-list">
-      <li><strong>Current Focus (LLM Post-Training &amp; Agentic RL):</strong> Online reinforcement learning and policy optimization for multi-turn tool-using agents, long-horizon credit assignment, and scalable agentic RL training.</li>
+      <li><strong>Current Focus (LLM Post-Training &amp; Agentic RL):</strong> Online reinforcement learning and policy optimization for multi-turn tool-using agents, long-horizon credit assignment, and agentic/multimodal memory management.</li>
       <li><strong>Prior Research (Ph.D.):</strong> 3D human motion generation, text-guided human-object interaction (HOI) synthesis, and multimodal video understanding / action quality assessment.</li>
     </ul>
   </section>

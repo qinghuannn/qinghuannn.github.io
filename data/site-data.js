@@ -8,7 +8,7 @@ window.SITE_DATA = {
     "email": "linganzeng@gmail.com",
     "avatar": "images/myself.jpg?v=20261203",
     "avatarHover": "images/myself2.jpg?v=20261203",
-    "cvUrl": "cv/cv_en.pdf?v=20261203",
+    "cvUrl": "cv/cv_en.pdf?v=20261203b",
     "scholarUrl": "https://scholar.google.com/citations?user=Uyx8l8sAAAAJ&hl=en",
     "researchTags": [
       "LLM Post-Training",
