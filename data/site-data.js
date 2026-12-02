@@ -6,9 +6,9 @@ window.SITE_DATA = {
     "role": "Researcher",
     "affiliation": "Huawei Noah's Ark Lab",
     "email": "linganzeng@gmail.com",
-    "avatar": "images/myself.jpg",
-    "avatarHover": "images/myself2.jpg",
-    "cvUrl": "cv/cv_en.pdf",
+    "avatar": "images/myself.jpg?v=20261203",
+    "avatarHover": "images/myself2.jpg?v=20261203",
+    "cvUrl": "cv/cv_en.pdf?v=20261203",
     "scholarUrl": "https://scholar.google.com/citations?user=Uyx8l8sAAAAJ&hl=en",
     "researchTags": [
       "LLM Post-Training",
@@ -20,7 +20,7 @@ window.SITE_DATA = {
       "I am a Researcher at <strong>Huawei Noah's Ark Lab</strong>. I received my Ph.D. degree in Computer Science and Technology from <strong>Sun Yat-sen University</strong> in 2025, advised by Prof. <a href=\"https://www.isee-ai.cn/~zhwshi/\" target=\"_blank\" rel=\"noopener\">Wei-Shi Zheng</a>.",
       "My current research focuses on <strong>LLM post-training</strong> and <strong>agentic reinforcement learning (Agentic RL)</strong>. Previously, during my Ph.D., I worked extensively on <strong>human motion generation</strong>, <strong>human-object interaction</strong>, and <strong>video understanding</strong>."
     ],
-    "hiringNotice": "<strong>Hiring Research Interns:</strong> We are looking for motivated research interns interested in <strong>LLM post-training</strong> and <strong>Agentic RL</strong> at Huawei Noah's Ark Lab. Feel free to email me with your CV — also always happy to connect and discuss related research!"
+    "hiringNotice": "<strong>Hiring Research Interns:</strong> We are looking for self-motivated research interns in <strong>LLM post-training</strong> and <strong>Agentic RL</strong> at Huawei Noah's Ark Lab, oriented toward <strong>top-tier AI conference publications</strong>. Feel free to email me with your CV — also always happy to connect and discuss related research!"
   },
   "timeline": [
     {
@@ -277,10 +277,9 @@ window.SITE_DATA = {
       "authors": [
         "Yuan-Ming Li†",
         "An-Lan Wang†",
+        "Ling-An Zeng",
         "Kun-Yu Lin",
         "Yu-Ming Tang",
-        "Ling-An Zeng",
-        "Jian-Fang Hu",
         "Wei-Shi Zheng*"
       ],
       "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
@@ -291,10 +290,10 @@ window.SITE_DATA = {
       "selected": false,
       "tldr": "Introduces technical-point-aware descriptive action coaching to provide actionable fine-grained feedback for athletic performance videos.",
       "links": {
-        "paper": "https://arxiv.org/abs/2411.17130",
+        "paper": "https://doi.org/10.1609/aaai.v40i8.37601",
         "code": "https://github.com/iSEE-Laboratory/TechCoach"
       },
-      "bibtex": "@inproceedings{li2026techcoach,\n  title={TechCoach: Towards Technical-Point-Aware Descriptive Action Coaching},\n  author={Li, Yuan-Ming and Wang, An-Lan and Lin, Kun-Yu and Tang, Yu-Ming and Zeng, Ling-An and Hu, Jian-Fang and Zheng, Wei-Shi},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},\n  volume={40},\n  number={8},\n  pages={6699--6707},\n  year={2026}\n}"
+      "bibtex": "@inproceedings{li2026techcoach,\n  title={TechCoach: Towards Technical-Point-Aware Descriptive Action Coaching},\n  author={Li, Yuan-Ming and Wang, An-Lan and Zeng, Ling-An and Lin, Kun-Yu and Tang, Yu-Ming and Zheng, Wei-Shi},\n  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},\n  volume={40},\n  number={8},\n  pages={6699--6707},\n  year={2026}\n}"
     },
     {
       "id": "chainhoi2025",
