@@ -19,8 +19,7 @@ window.SITE_DATA = {
     "bio": [
       "I am a Researcher at <strong>Huawei Noah's Ark Lab</strong>. I received my Ph.D. degree in Computer Science and Technology from <strong>Sun Yat-sen University</strong> in 2025, advised by Prof. <a href=\"https://www.isee-ai.cn/~zhwshi/\" target=\"_blank\" rel=\"noopener\">Wei-Shi Zheng</a>.",
       "My current research focuses on <strong>LLM post-training</strong> and <strong>agentic reinforcement learning (Agentic RL)</strong>. Previously, during my Ph.D., I worked extensively on <strong>human motion generation</strong>, <strong>human-object interaction</strong>, and <strong>video understanding</strong>."
-    ],
-    "hiringNotice": "<strong>Hiring Research Interns:</strong> We are looking for self-motivated research interns in <strong>LLM post-training</strong> and <strong>Agentic RL</strong> at Huawei Noah's Ark Lab, oriented toward <strong>top-tier AI conference publications</strong>. Feel free to email me with your CV — also always happy to connect and discuss related research!"
+    ]
   },
   "timeline": [
     {
